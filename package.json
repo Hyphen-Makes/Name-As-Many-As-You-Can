@@ -1,18 +1,15 @@
 {
-  "name": "character-rush",
+  "name": "party-arcade",
   "version": "1.0.0",
-  "private": true,
-  "description": "Online multiplayer character-naming party game",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node server.js"
-  },
-  "dependencies": {
-    "express": "^4.21.2",
-    "socket.io": "^4.8.1"
+    "start": "node server.js"
   },
   "engines": {
     "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
   }
 }
